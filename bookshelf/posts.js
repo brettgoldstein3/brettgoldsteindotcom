@@ -2,10 +2,25 @@
 // `note` is the age (birthday recaps) or the year (year recaps) the post looks back on.
 // `text` is the caption, verbatim.
 export const POSTS = {
-  // The 2026 year recap hasn't been posted yet.
   'unrest': {
     note: '2026',
-    comingSoon: true,
+    text: `This was an unusually brutal year for me.
+
+- Lost my exec coach Susan to cancer
+- Had multiple opportunities for generational wealth slip through my fingers
+- Experienced the worst of modern dating. Love bombers, rebounders and ghosts… oh my.
+
+My identity and plans for my life were built up and destroyed so many times, so suddenly, and I counted so many chickens that never hatched that my soul needs physical therapy for the whiplash.
+
+There are very real timelines I narrowly missed where I'm currently living in my dream home with my fiancée and our mini schnauzer named Isabella.
+
+Meanwhile, I’ve watched people left and right become AI decamillionaires or meet their life partners like it's the Rapture and God keeps lifting me 30 feet in the air then dropping me back down like he can’t decide if its time for my ascent to heaven too.
+
+But I gotta be grateful. God stacked a few too many plates on the barbell of my life and said “you can do it.” And while I'm not done with my set, I’m clearly doing it.
+
+I grew my audience considerably on LinkedIn and X, launched products that reached millions of people, went from being an ideas guy to building and shipping entire apps myself, got back into making music (album in 2027!), reconnected with my Jewish roots and developed a much deeper appreciation for the friends and family who show up for me when times were hard.
+
+Good riddance to 2026 and good morning to 2027 and the rest of my life.`,
   },
 
   'boundless-creation': {

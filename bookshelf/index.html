@@ -245,7 +245,7 @@
           ['everything-happens', 'Everything Happens So Much'],
         ].forEach(function (b) {
           var img = document.createElement('img');
-          img.src = '../assets/book/' + b[0] + '-zine-cover.webp';
+          img.src = '../assets/book/' + b[0] + (b[0] === 'unrest' ? '' : '-zine') + '-cover.webp';
           img.alt = b[1] + ' by Brett Goldstein';
           img.loading = 'lazy';
           var item = img;
@@ -283,7 +283,7 @@
     // age or year recaps) stay listed here but are left off the shelf.
     // `pages` is the thickness of the page block; it sets how fat the book is.
     const BOOKS = [
-      { slug: 'unrest',               title: 'The Unrest of My Life',          pages: 0.30, type: 'serif', ink: '#ead9bf', paperCover: 'unrest-zine' },
+      { slug: 'unrest',               title: 'The Unrest of My Life',          pages: 0.30, type: 'serif', ink: '#ead9bf' },
       { slug: 'boundless-creation',   title: 'Boundless Creation',             pages: 0.27, type: 'sans',  ink: '#d3d4cf', caps: true, accent: '#c98d3a', paperCover: 'boundless-creation-zine' },
       { slug: 'as-many-hours',        title: 'As Many Hours as Possible',      pages: 0.22, type: 'serif', ink: '#c8b47e', paperCover: 'as-many-hours-zine' },
       { slug: '144-days',             title: '144 Days',                       pages: 0.34, type: 'sans',  ink: '#f1e9d8', paperCover: '144-days-zine' },
